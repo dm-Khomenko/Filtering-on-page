@@ -1,0 +1,66 @@
+[
+	{
+		"type": "redFox",
+		"img": "./img/redsmile1.png",
+		"title": "Red smile fox",
+		"likeCount": "2547",
+		"description": 
+		"Lorem ipsum dolor sit amet, eu mei posse possim atomorum, vix cu fabellas assueverit. Vel ad option partiendo maiestatis, nec affert appetere."
+	},
+	{
+		"type": "petFox",
+		"img": "./img/petsmile2.png",
+		"title": "Pet smile fox",
+		"likeCount": "9764",
+		"description": 
+		"Lorem ipsum dolor sit amet, eu mei posse possim atomorum, vix cu fabellas assueverit. Vel ad option partiendo maiestatis, nec affert appetere te."
+	},
+	{
+		"type": "petFox",
+		"img": "./img/petsmile1.png",
+		"title": "Pet smile fox",	
+		"likeCount": "1000",
+		"description": 
+		"Lorem ipsum dolor sit amet, eu mei posse possim atomorum, vix cu fabellas assueverit. Vel ad option."
+	},
+	{
+		"type": "kitFox",
+		"img": "./img/kitsmile2.png",
+		"title": "Kit smile fox",
+		"likeCount": "1287",
+		"description": 
+		"Lorem ipsum dolor sit amet, eu mei posse possim atomorum, vix cu fabellas assueverit. Vel ad option partiendo maiestatis, nec affert appetere te."
+	},
+	{
+		"type": "arcticFox",
+		"img": "./img/arcticsmile1.png",
+		"title": "Arctic smile fox",
+		"likeCount": "4659",
+		"description": 
+		"Lorem ipsum dolor sit amet, eu mei posse possim atomorum, vix cu fabellas assueverit. Vel ad option partiendo maiestatis, nec affert appetere te, his assentior libris docendi tractatos mea eu."
+	},
+	{
+		"type": "fennecFox",
+		"img": "./img/fennecsmile1.png",
+		"title": "Fennec smile fox",
+		"likeCount": "9897",
+		"description": 
+		"Lorem ipsum dolor sit amet, eu mei posse possim atomorum, vix cu fabellas assueverit. Vel ad option partiendo maiestatis, nec affert appetere te, his assentior libris docendi tractatos mea eu."
+	},
+	{
+		"type": "kitFox",
+		"img": "./img/kitsmile1.png",
+		"title": "Kit smile fox",
+		"likeCount": "0037",
+		"description": 
+		"Lorem ipsum dolor sit amet, eu mei posse possim atomorum, vix cu fabellas assueverit. Vel ad option partiendo maiestatis, nec affert appetere te, his ipsum corpora no."
+	},
+	{
+		"type": "redFox",
+		"img": "./img/redslile2.png",
+		"title": "Red smile fox",
+		"likeCount": "1100",
+		"description": 
+		"Lorem ipsum dolor sit amet, eu mei posse possim atomorum, vix cu fabellas assueverit. Vel ad option partiendo maiestatis, nec affert appetere te, his assentior libris docendi tractatos mea eu."
+	}
+]
